@@ -1,0 +1,120 @@
+:root {
+  --bg: #0b1020;
+  --bg-elev: #0f1530;
+  --card: #121936;
+  --text: #eaf0ff;
+  --muted: #b8c2e0;
+  --primary: #6ea8fe;
+  --primary-strong: #5a93f0;
+  --accent: #8a6bff;
+  --success: #67e0a3;
+  --warning: #ffd166;
+  --danger: #ff6b6b;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: var(--text);
+  background-color: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--muted);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(110,168,254,0.15), transparent 60%),
+    radial-gradient(900px 500px at 90% -20%, rgba(138,107,255,0.18), transparent 60%),
+    radial-gradient(700px 400px at 50% 110%, rgba(103,224,163,0.12), transparent 60%),
+    var(--bg);
+}
+
+h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  margin: 0;
+}
+
+button {
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 0.75em 1.2em;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  color: var(--text);
+  cursor: pointer;
+  transition: all 200ms ease;
+}
+button:hover {
+  border-color: rgba(255,255,255,0.25);
+  transform: translateY(-1px);
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px;
+  margin: 0 auto;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.05);
+}
+
+.primary {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  color: #0b1020;
+  border: none;
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+/* Responsive helpers */
+@media (max-width: 768px) {
+  h1 { font-size: 2.25rem; }
+}
